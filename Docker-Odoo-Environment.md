@@ -2,3 +2,6 @@ Cuando empece con Odoo, hace ya muchos años fui a ver a un desarrollador para q
 Ah claro ... dije yo, y que cuerno sera un ambiente... y no le pregunte porque no queria quedar como el reverendo newbie que era.
 
 Luego de unos a~nos ya tenia mi propio ambiente, y de eso se trata este art'iculo'
+
+Que es un ambiente?
+===================
