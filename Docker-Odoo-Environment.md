@@ -1,0 +1,3 @@
+Cuando empece con Odoo, hace ya muchos años fui a ver a un desarrollador para que me ayudara con algunos consejos, recuerdo que le pregunte: Que IDE (Integrated Development Environment) me recomendas para esto? y me dijo: El IDE la verdad no importa mucho lo que necesitas es un ambiente... 
+Ah claro ... dije yo, y que cuerno sera un ambiente... y no le pregunte porque no queria quedar como el reberendo newbie que era.
+
