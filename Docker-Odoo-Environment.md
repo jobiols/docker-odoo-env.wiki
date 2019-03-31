@@ -2,7 +2,7 @@ Introdución
 ============
 Cuando empece con Odoo, hace ya muchos años fui a ver a un desarrollador para que me ayudara con algunos consejos, 
 recuerdo que le pregunte: Que IDE (Integrated Development Environment) me recomendas para esto? y él me dijo: 
-El IDE la verdad no importa mucho *lo que necesitas es un ambiente...* 
+El IDE la verdad no importa mucho **lo que necesitas es un ambiente...** 
 
 Ah claro ... dije yo, (y que cuerno sera un ambiente...) y no le pregunte porque no queria quedar como el 
 reverendo newbie que era.
@@ -10,7 +10,7 @@ reverendo newbie que era.
 Luego de unos años ya tenia mi propio ambiente, y de eso se trata este artículo.
 
 Porque necesitamos un ambiente?
-===============================
+...............................
 
 Cuando desarrollamos codigo y encima pretendemos que funcione bien, tenemos que lidiar con muchas cosas
 por ejemplo: Como estamos seguros que la funcionalidad que estamos probando funciona con la ultima data
