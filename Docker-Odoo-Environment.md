@@ -1,8 +1,11 @@
 Introdución
 ============
-Cuando empece con Odoo, hace ya muchos años fui a ver a un desarrollador para que me ayudara con algunos consejos, recuerdo que le pregunte: Que IDE (Integrated Development Environment) me recomendas para esto? y él me dijo: El IDE la verdad no importa mucho lo que necesitas es un ambiente... 
+Cuando empece con Odoo, hace ya muchos años fui a ver a un desarrollador para que me ayudara con algunos consejos, 
+recuerdo que le pregunte: Que IDE (Integrated Development Environment) me recomendas para esto? y él me dijo: 
+El IDE la verdad no importa mucho *lo que necesitas es un ambiente...* 
 
-Ah claro ... dije yo, (y que cuerno sera un ambiente...) y no le pregunte porque no queria quedar como el reverendo newbie que era.
+Ah claro ... dije yo, (y que cuerno sera un ambiente...) y no le pregunte porque no queria quedar como el 
+reverendo newbie que era.
 
 Luego de unos años ya tenia mi propio ambiente, y de eso se trata este artículo.
 
@@ -29,9 +32,9 @@ poder subir o bajar codigo de repositorios en forma manual etc. etc.
 Concretamente deberia cumplir los siguietes requisitos
 0 bajar automaticamente todos los repositorios de un proyecto y crear una instancia funcional de cualquier cliente
 con un solo comando.
-1 bajar codigo del branch principal
-2 crear branch de trabajo con el nombre del issue en el que se va a trabajar y solo por ese trabajo.
-3 desarrollar y testear el software
-4 bajar un backup de produccion desactivarlo y restaurarlo en la base local
-5 correr test unitarios
+1. bajar codigo del branch principal
+2. crear branch de trabajo con el nombre del issue en el que se va a trabajar y solo por ese trabajo.
+3. desarrollar y testear el software
+4. bajar un backup de produccion desactivarlo y restaurarlo en la base local
+5. correr test unitarios
 
